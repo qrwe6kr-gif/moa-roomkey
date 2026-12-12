@@ -2,6 +2,8 @@
   "outputDirectory": "public",
   "rewrites": [
     { "source": "/k/:token", "destination": "/index.html" },
-    { "source": "/owner", "destination": "/owner.html" }
+    { "source": "/owner", "destination": "/owner.html" },
+    { "source": "/c/:token", "destination": "/care.html" },
+    { "source": "/care-admin", "destination": "/care-admin.html" }
   ]
 }
