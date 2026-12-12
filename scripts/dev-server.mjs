@@ -29,6 +29,8 @@ http.createServer(async (req, res) => {
     }
     if (/^\/k\/[^/]+$/.test(p)) p = "/index.html";
     if (p === "/owner") p = "/owner.html";
+    if (/^\/c\/[^/]+$/.test(p)) p = "/care.html";
+    if (p === "/care-admin") p = "/care-admin.html";
     if (p === "/") p = "/index.html";
     const file = path.join(root, "public", path.normalize(p));
     if (!file.startsWith(path.join(root, "public")) || !(await stat(file).catch(() => null))?.isFile()) { res.statusCode = 404; return res.end("not found"); }
