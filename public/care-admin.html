@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ef">
+<meta name="robots" content="noindex">
+<title>톡 안심태그 · 복지사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/care.css">
+<style>
+  .w { padding: 48px 20px 28px; gap: 12px; }
+  .w h1 { font-size: 28px; }
+  .al { background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; }
+  .al.urgent, .al.emergency { background: var(--crim-bg); border-color: var(--crim); }
+  .al.normal { border-color: var(--amber); }
+  .al .top { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; }
+  .al .lv { color: #fff; font-size: 14px; font-weight: 900; padding: 3px 10px; border-radius: 999px; }
+  .lv.emergency, .lv.urgent { background: var(--crim); } .lv.normal { background: var(--amber); }
+  .al .tm { margin-left: auto; color: var(--mut); font-size: 13px; font-weight: 500; }
+  .al .what { font-size: 19px; font-weight: 900; }
+  .al .said { font-size: 15px; color: var(--mut); }
+  .al .acts { display: flex; gap: 8px; margin-top: 4px; }
+  .al .acts button { flex: 1; padding: 10px; border-radius: 12px; font-size: 15px; font-weight: 700; background: #fff; border: 1.5px solid var(--line); }
+  .al .acts button.p { background: var(--acc); color: #fff; border-color: var(--acc); }
+  .al .sent { background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 14px; }
+  .al .sent b { color: var(--acc); font-weight: 500; display: block; margin-top: 2px; }
+  .al form { display: flex; gap: 8px; }
+  .al input { flex: 1; border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 15px; }
+  .al form button { padding: 0 14px; border-radius: 12px; background: var(--acc); color: #fff; font-weight: 700; font-size: 15px; }
+  .quick { display: flex; flex-wrap: wrap; gap: 6px; }
+  .quick button { font-size: 13px; padding: 6px 10px; border-radius: 999px; background: var(--soft); }
+  .box { background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 14px 16px; font-size: 14px; color: var(--mut); }
+  .box b { color: var(--ink); display: block; font-size: 15px; margin-bottom: 2px; }
+  .memo { white-space: pre-line; color: var(--ink); }
+  .outline { width: 100%; padding: 14px; border-radius: 14px; border: 2px solid var(--dark); font-size: 16px; font-weight: 700; color: var(--dark); background: #fff; }
+  .foot { display: flex; justify-content: space-between; font-size: 12px; color: var(--mut); }
+  .foot button { text-decoration: underline; font-size: 12px; color: var(--mut); }
+  .pin { margin: auto; display: flex; flex-direction: column; gap: 14px; width: 100%; }
+  .pin input { font-size: 24px; padding: 14px; border-radius: 14px; border: 2px solid var(--line); text-align: center; }
+  .warn { font-size: 13px; color: var(--crim); }
+</style>
+</head>
+<body>
+<div id="app"><div class="loading">…</div></div>
+<script type="module" src="/care-admin.js"></script>
+</body>
+</html>
